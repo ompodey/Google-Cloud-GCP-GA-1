@@ -10,6 +10,7 @@ This repository contains code and artifacts for the "Iris Classifier using Verte
 
 ## Files included
 - `final_notebook.ipynb` — cleaned notebook combining training and interface script steps.
+- `requirements.txt` - contains all the requireds libraries/packages.
 
 ## How to run locally (reproduce evaluation)
 1. Install dependencies:
